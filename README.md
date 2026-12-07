@@ -26,7 +26,7 @@ EmDash already copies the alt text of a media library image into every entry tha
 |---|---|---|
 | Anthropic API key | *(empty)* | Stored encrypted. Nothing is written without it. |
 | Claude model | Claude Haiku 4.5 | Haiku is fast enough to run while images are uploaded and entries saved. Claude Sonnet 5.5 and Claude Opus 5.5 write richer descriptions but take longer; with them, a declined image is retried on another model automatically. |
-| Media library language | Site language | The language of the alt text stored in the media library, which entries in that language inherit. **Set it** if your EmDash site language setting differs from your content's main language: the admin page shows which one is used. |
+| Media library language | Site language | The language of the alt text stored in the media library, which entries in that language inherit, chosen from a list of common languages. **Set it** if your EmDash site language setting differs from your content's main language: the admin page shows which one is used. |
 | Describe new images on upload | On | Writes alt text on the media library item right after the upload. Alt text given with the upload, or typed while Claude writes, is kept. |
 | Complete alt text when entries are saved | On | Describes images with no alt text, and translates alt text into the entry's language for entries in other languages. |
 | Collections | *(all with an image field)* | Comma-separated slugs to limit the plugin to. |
